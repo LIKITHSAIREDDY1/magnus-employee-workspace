@@ -1,5 +1,14 @@
 # Magnus
 
+## Live website
+
+[Open Magnus on GitHub Pages](https://likithsaireddy1.github.io/magnus-employee-workspace/)
+
+Sign in with `training@jalaacademy.com` and `jobprogram`. The hosted demo stores data in each visitor’s browser.
+
+The localhost address in the server setup below only works after starting the Python server on your own computer.
+
+
 A local full-stack implementation of the Magnus employee workspace and More Menu demonstrations. Built with Python's HTTP server, SQLite, and browser JavaScript. No package installation is required.
 
 ## Open without a server
