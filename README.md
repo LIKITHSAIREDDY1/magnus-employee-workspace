@@ -6,8 +6,6 @@
 
 Sign in with `training@jalaacademy.com` and `jobprogram`. The hosted demo stores data in each visitor’s browser.
 
-The localhost address in the server setup below only works after starting the Python server on your own computer.
-
 
 A local full-stack implementation of the Magnus employee workspace and More Menu demonstrations. Built with Python's HTTP server, SQLite, and browser JavaScript. No package installation is required.
 
@@ -29,7 +27,6 @@ Requires Python 3.10 or newer.
 python server.py
 ```
 
-Open http://127.0.0.1:8000 and sign in with the local demo account.
 
 - Email: training@jalaacademy.com
 - Password: jobprogram
